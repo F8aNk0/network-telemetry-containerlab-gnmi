@@ -1,0 +1,76 @@
+===================================
+ Containerlab Project Final Test
+===================================
+
+[1] Checking network topology...
+15:40:46 INFO Parsing & checking topology file=telemetry-testbed-srl-srl-fixed.yaml
+[1m╭[0m[1m───────────────────────────────────[0m[1m┬[0m[1m────────────────────────────────────────────────[0m[1m┬[0m[1m─────────[0m[1m┬[0m[1m───────────────────[0m[1m╮[0m
+[1m│[0m[1m                Name               [0m[1m│[0m[1m                   Kind/Image                   [0m[1m│[0m[1m  State  [0m[1m│[0m[1m   IPv4/6 Address  [0m[1m│[0m
+[1m├[0m[1m───────────────────────────────────[0m[1m┼[0m[1m────────────────────────────────────────────────[0m[1m┼[0m[1m─────────[0m[1m┼[0m[1m───────────────────[0m[1m┤[0m
+│ clab-telemetry-testbed-srl-srl-c1 │ linux                                          │ running │ 172.20.20.3       │
+│                                   │ giros-dit/clab-telemetry-testbed-ubuntu:latest │         │ 3fff:172:20:20::3 │
+├───────────────────────────────────┼────────────────────────────────────────────────┼─────────┼───────────────────┤
+│ clab-telemetry-testbed-srl-srl-c2 │ linux                                          │ running │ 172.20.20.5       │
+│                                   │ giros-dit/clab-telemetry-testbed-ubuntu:latest │         │ 3fff:172:20:20::5 │
+├───────────────────────────────────┼────────────────────────────────────────────────┼─────────┼───────────────────┤
+│ clab-telemetry-testbed-srl-srl-r1 │ nokia_srlinux                                  │ running │ 172.20.20.2       │
+│                                   │ ghcr.io/nokia/srlinux                          │         │ 3fff:172:20:20::2 │
+├───────────────────────────────────┼────────────────────────────────────────────────┼─────────┼───────────────────┤
+│ clab-telemetry-testbed-srl-srl-r2 │ nokia_srlinux                                  │ running │ 172.20.20.4       │
+│                                   │ ghcr.io/nokia/srlinux                          │         │ 3fff:172:20:20::4 │
+╰───────────────────────────────────┴────────────────────────────────────────────────┴─────────┴───────────────────╯
+
+[2] Configuring clients...
+Checking client containers...
+Configuring Client 1...
+Configuring Client 2...
+Client configuration completed successfully!
+
+[3] Testing Client 1 to Router 1...
+PING 10.0.1.1 (10.0.1.1) 56(84) bytes of data.
+64 bytes from 10.0.1.1: icmp_seq=1 ttl=64 time=2.83 ms
+64 bytes from 10.0.1.1: icmp_seq=2 ttl=64 time=3.25 ms
+64 bytes from 10.0.1.1: icmp_seq=3 ttl=64 time=4.17 ms
+64 bytes from 10.0.1.1: icmp_seq=4 ttl=64 time=2.07 ms
+
+--- 10.0.1.1 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3004ms
+rtt min/avg/max/mdev = 2.076/3.084/4.170/0.757 ms
+
+[4] Testing Client 2 to Router 2...
+PING 10.0.2.1 (10.0.2.1) 56(84) bytes of data.
+64 bytes from 10.0.2.1: icmp_seq=1 ttl=64 time=6.04 ms
+64 bytes from 10.0.2.1: icmp_seq=2 ttl=64 time=2.53 ms
+64 bytes from 10.0.2.1: icmp_seq=3 ttl=64 time=4.72 ms
+64 bytes from 10.0.2.1: icmp_seq=4 ttl=64 time=2.52 ms
+
+--- 10.0.2.1 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3004ms
+rtt min/avg/max/mdev = 2.527/3.957/6.046/1.501 ms
+
+[5] Testing End-to-End Connectivity...
+PING 10.0.2.2 (10.0.2.2) 56(84) bytes of data.
+64 bytes from 10.0.2.2: icmp_seq=1 ttl=62 time=1.66 ms
+64 bytes from 10.0.2.2: icmp_seq=2 ttl=62 time=3.91 ms
+64 bytes from 10.0.2.2: icmp_seq=3 ttl=62 time=1.09 ms
+64 bytes from 10.0.2.2: icmp_seq=4 ttl=62 time=1.04 ms
+
+--- 10.0.2.2 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3006ms
+rtt min/avg/max/mdev = 1.045/1.930/3.917/1.172 ms
+
+[6] Checking R1 interface...
+========================================================================================================================================================================================================
+ethernet-1/1 is up, speed 25G, type None
+  ethernet-1/1.0 is up
+    Network-instances:
+      * Name: default (default)
+    Encapsulation   : null
+    Type            : routed
+    IPv4 addr    : 10.0.1.1/24 (static, preferred, primary)
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+========================================================================================================================================================================================================
+
+===================================
+ ALL NETWORK TESTS COMPLETED!
+===================================

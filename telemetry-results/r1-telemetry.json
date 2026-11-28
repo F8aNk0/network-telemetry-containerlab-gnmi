@@ -1,0 +1,283 @@
+{
+  "source": "172.20.20.2:57400",
+  "subscription-name": "default-1792767214",
+  "timestamp": 1792767214161932531,
+  "time": "2026-10-23T14:53:34.161932531Z",
+  "updates": [
+    {
+      "Path": "srl_nokia-interfaces:interface[name=ethernet-1/1]/statistics",
+      "values": {
+        "srl_nokia-interfaces:interface/statistics": {
+          "carrier-transitions": "1",
+          "in-broadcast-packets": "0",
+          "in-discarded-packets": "2",
+          "in-error-packets": "0",
+          "in-fcs-error-packets": "0",
+          "in-multicast-packets": "0",
+          "in-octets": "31884",
+          "in-packets": "315",
+          "in-unicast-packets": "313",
+          "interface-transitions": "1",
+          "link-transitions": "0",
+          "out-broadcast-packets": "6",
+          "out-discarded-packets": "0",
+          "out-error-packets": "0",
+          "out-mirror-octets": "0",
+          "out-mirror-packets": "0",
+          "out-multicast-packets": "30",
+          "out-octets": "37846",
+          "out-packets": "348",
+          "out-unicast-packets": "312"
+        }
+      }
+    }
+  ]
+}
+{
+  "sync-response": true
+}
+{
+  "source": "172.20.20.2:57400",
+  "subscription-name": "default-1792767214",
+  "timestamp": 1792767219162657845,
+  "time": "2026-10-23T14:53:39.162657845Z",
+  "updates": [
+    {
+      "Path": "srl_nokia-interfaces:interface[name=ethernet-1/1]/statistics",
+      "values": {
+        "srl_nokia-interfaces:interface/statistics": {
+          "carrier-transitions": "1",
+          "in-broadcast-packets": "0",
+          "in-discarded-packets": "2",
+          "in-error-packets": "0",
+          "in-fcs-error-packets": "0",
+          "in-multicast-packets": "0",
+          "in-octets": "31884",
+          "in-packets": "315",
+          "in-unicast-packets": "313",
+          "interface-transitions": "1",
+          "link-transitions": "0",
+          "out-broadcast-packets": "6",
+          "out-discarded-packets": "0",
+          "out-error-packets": "0",
+          "out-mirror-octets": "0",
+          "out-mirror-packets": "0",
+          "out-multicast-packets": "30",
+          "out-octets": "37846",
+          "out-packets": "348",
+          "out-unicast-packets": "312"
+        }
+      }
+    }
+  ]
+}
+{
+  "source": "172.20.20.2:57400",
+  "subscription-name": "default-1792767214",
+  "timestamp": 1792767224164749678,
+  "time": "2026-10-23T14:53:44.164749678Z",
+  "updates": [
+    {
+      "Path": "srl_nokia-interfaces:interface[name=ethernet-1/1]/statistics",
+      "values": {
+        "srl_nokia-interfaces:interface/statistics": {
+          "carrier-transitions": "1",
+          "in-broadcast-packets": "0",
+          "in-discarded-packets": "2",
+          "in-error-packets": "0",
+          "in-fcs-error-packets": "0",
+          "in-multicast-packets": "0",
+          "in-octets": "31884",
+          "in-packets": "315",
+          "in-unicast-packets": "313",
+          "interface-transitions": "1",
+          "link-transitions": "0",
+          "out-broadcast-packets": "6",
+          "out-discarded-packets": "0",
+          "out-error-packets": "0",
+          "out-mirror-octets": "0",
+          "out-mirror-packets": "0",
+          "out-multicast-packets": "30",
+          "out-octets": "37846",
+          "out-packets": "348",
+          "out-unicast-packets": "312"
+        }
+      }
+    }
+  ]
+}
+{
+  "source": "172.20.20.2:57400",
+  "subscription-name": "default-1792767214",
+  "timestamp": 1792767229164459035,
+  "time": "2026-10-23T14:53:49.164459035Z",
+  "updates": [
+    {
+      "Path": "srl_nokia-interfaces:interface[name=ethernet-1/1]/statistics",
+      "values": {
+        "srl_nokia-interfaces:interface/statistics": {
+          "carrier-transitions": "1",
+          "in-broadcast-packets": "0",
+          "in-discarded-packets": "2",
+          "in-error-packets": "0",
+          "in-fcs-error-packets": "0",
+          "in-multicast-packets": "0",
+          "in-octets": "32700",
+          "in-packets": "323",
+          "in-unicast-packets": "321",
+          "interface-transitions": "1",
+          "link-transitions": "0",
+          "out-broadcast-packets": "6",
+          "out-discarded-packets": "0",
+          "out-error-packets": "0",
+          "out-mirror-octets": "0",
+          "out-mirror-packets": "0",
+          "out-multicast-packets": "31",
+          "out-octets": "38855",
+          "out-packets": "357",
+          "out-unicast-packets": "320"
+        }
+      }
+    }
+  ]
+}
+{
+  "source": "172.20.20.2:57400",
+  "subscription-name": "default-1792767214",
+  "timestamp": 1792767234165538490,
+  "time": "2026-10-23T14:53:54.16553849Z",
+  "updates": [
+    {
+      "Path": "srl_nokia-interfaces:interface[name=ethernet-1/1]/statistics",
+      "values": {
+        "srl_nokia-interfaces:interface/statistics": {
+          "carrier-transitions": "1",
+          "in-broadcast-packets": "0",
+          "in-discarded-packets": "2",
+          "in-error-packets": "0",
+          "in-fcs-error-packets": "0",
+          "in-multicast-packets": "0",
+          "in-octets": "35314",
+          "in-packets": "349",
+          "in-unicast-packets": "347",
+          "interface-transitions": "1",
+          "link-transitions": "0",
+          "out-broadcast-packets": "6",
+          "out-discarded-packets": "0",
+          "out-error-packets": "0",
+          "out-mirror-octets": "0",
+          "out-mirror-packets": "0",
+          "out-multicast-packets": "31",
+          "out-octets": "41469",
+          "out-packets": "383",
+          "out-unicast-packets": "346"
+        }
+      }
+    }
+  ]
+}
+{
+  "source": "172.20.20.2:57400",
+  "subscription-name": "default-1792767214",
+  "timestamp": 1792767239167400611,
+  "time": "2026-10-23T14:53:59.167400611Z",
+  "updates": [
+    {
+      "Path": "srl_nokia-interfaces:interface[name=ethernet-1/1]/statistics",
+      "values": {
+        "srl_nokia-interfaces:interface/statistics": {
+          "carrier-transitions": "1",
+          "in-broadcast-packets": "0",
+          "in-discarded-packets": "2",
+          "in-error-packets": "0",
+          "in-fcs-error-packets": "0",
+          "in-multicast-packets": "0",
+          "in-octets": "37864",
+          "in-packets": "374",
+          "in-unicast-packets": "372",
+          "interface-transitions": "1",
+          "link-transitions": "0",
+          "out-broadcast-packets": "6",
+          "out-discarded-packets": "0",
+          "out-error-packets": "0",
+          "out-mirror-octets": "0",
+          "out-mirror-packets": "0",
+          "out-multicast-packets": "31",
+          "out-octets": "44019",
+          "out-packets": "408",
+          "out-unicast-packets": "371"
+        }
+      }
+    }
+  ]
+}
+{
+  "source": "172.20.20.2:57400",
+  "subscription-name": "default-1792767214",
+  "timestamp": 1792767244169486529,
+  "time": "2026-10-23T14:54:04.169486529Z",
+  "updates": [
+    {
+      "Path": "srl_nokia-interfaces:interface[name=ethernet-1/1]/statistics",
+      "values": {
+        "srl_nokia-interfaces:interface/statistics": {
+          "carrier-transitions": "1",
+          "in-broadcast-packets": "0",
+          "in-discarded-packets": "2",
+          "in-error-packets": "0",
+          "in-fcs-error-packets": "0",
+          "in-multicast-packets": "0",
+          "in-octets": "40414",
+          "in-packets": "399",
+          "in-unicast-packets": "397",
+          "interface-transitions": "1",
+          "link-transitions": "0",
+          "out-broadcast-packets": "6",
+          "out-discarded-packets": "0",
+          "out-error-packets": "0",
+          "out-mirror-octets": "0",
+          "out-mirror-packets": "0",
+          "out-multicast-packets": "31",
+          "out-octets": "46569",
+          "out-packets": "433",
+          "out-unicast-packets": "396"
+        }
+      }
+    }
+  ]
+}
+{
+  "source": "172.20.20.2:57400",
+  "subscription-name": "default-1792767214",
+  "timestamp": 1792767249168864756,
+  "time": "2026-10-23T14:54:09.168864756Z",
+  "updates": [
+    {
+      "Path": "srl_nokia-interfaces:interface[name=ethernet-1/1]/statistics",
+      "values": {
+        "srl_nokia-interfaces:interface/statistics": {
+          "carrier-transitions": "1",
+          "in-broadcast-packets": "0",
+          "in-discarded-packets": "2",
+          "in-error-packets": "0",
+          "in-fcs-error-packets": "0",
+          "in-multicast-packets": "0",
+          "in-octets": "42148",
+          "in-packets": "416",
+          "in-unicast-packets": "414",
+          "interface-transitions": "1",
+          "link-transitions": "0",
+          "out-broadcast-packets": "6",
+          "out-discarded-packets": "0",
+          "out-error-packets": "0",
+          "out-mirror-octets": "0",
+          "out-mirror-packets": "0",
+          "out-multicast-packets": "31",
+          "out-octets": "48303",
+          "out-packets": "450",
+          "out-unicast-packets": "413"
+        }
+      }
+    }
+  ]
+}

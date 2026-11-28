@@ -1,0 +1,12 @@
+clab-*/
+lab-backup/
+.env
+.venv/
+__pycache__/
+*.pyc
+*.key
+*.pem
+*.p12
+*.pfx
+*.tar.gz
+*-config.json
